@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class MyTextStyles {
   static const TextStyle headline1 = TextStyle(
@@ -18,5 +20,4 @@ class MyTextStyles {
     color: Colors.grey,
   );
 
-  // Add more text styles as needed
 }

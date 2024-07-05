@@ -1,3 +1,4 @@
+import 'package:driver_taxi/pages/SplashScreenPage.dart';
 import 'package:flutter/material.dart';
 
 class Mainpage extends StatefulWidget {
@@ -12,11 +13,13 @@ class _MainpageState extends State<Mainpage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const  Text(
+        title: const  Text( 
+          
           "assalom aleykum bratim ",
-        ),
+        ), backgroundColor: Colors.cyan,
         centerTitle: true,
       ),
+      body: MySplashScreen(),
     );
   }
 }
