@@ -2,6 +2,7 @@ import 'dart:async';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
+import './defaultpage.dart';
 class MySplashScreen extends StatefulWidget {
   const MySplashScreen({super.key});
 
@@ -13,15 +14,15 @@ class _MySplashScreenState extends State<MySplashScreen> {
   startTimer() {
     Timer(
         const Duration(
-          seconds: 3,
+          seconds: 2,
         ), () async {
       // userni home screenga jo`natish
-      // if (await fAuth.currentUser != null) {
-      //   currentFireBaseUser=fAuth.currentUser;
-      //    Navigator.push(
-      //     context,
-      //     MaterialPageRoute(builder: (c) => MainScreen()),
-      //   );
+      if (true) {
+         Navigator.push(
+          context,
+          MaterialPageRoute(builder: (c) => MainScreen()),
+        );
+      }
       // } else {
       //   Navigator.push(
       //     context,

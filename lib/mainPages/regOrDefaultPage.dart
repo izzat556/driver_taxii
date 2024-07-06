@@ -1,4 +1,4 @@
-import 'package:driver_taxi/pages/SplashScreenPage.dart';
+import 'package:driver_taxi/mainPages/SplashScreenPage.dart';
 import 'package:flutter/material.dart';
 
 class Mainpage extends StatefulWidget {
