@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'pages/regOrDefaultPage.dart';
+import 'mainPages/VoytiOrDefaultPage.dart';
 void main(List<String> args) {
   runApp( const MaterialApp(
     debugShowCheckedModeBanner: false,

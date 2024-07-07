@@ -2,7 +2,7 @@ import 'dart:async';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
-import './defaultpage.dart';
+import 'defaultpage.dart';
 class MySplashScreen extends StatefulWidget {
   const MySplashScreen({super.key});
 
