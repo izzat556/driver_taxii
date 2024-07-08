@@ -34,7 +34,7 @@ class _MyAppState extends State<MyApp> {
         BlocProvider<AuthBloc>(create:(BuildContext context)=> AuthBloc() 
         ),
       ], 
-    child: MaterialApp(
+    child: const MaterialApp(
       debugShowCheckedModeBanner: false,
       home: SplashScreen(),
     )
