@@ -1,3 +1,24 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+import 'package:flutter/material.dart';
+import 'mainPages/VoytiOrDefaultPage.dart';
+void main(List<String> args) {
+  runApp( const MaterialApp(
+    debugShowCheckedModeBanner: false,
+    home: MyApp(),
+  ));
+}
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Mainpage();
+  }
+}
+=======
+>>>>>>> f03e47c4930b5f8ce26d12e9c9cd76dc915102f6
 import 'dart:async';
 
 import 'package:driver_taxi/auth_bloc/login_page/auth_bloc.dart';
@@ -47,6 +68,7 @@ class MyApp extends StatelessWidget {
 class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key, required this.title});
 
+<<<<<<< HEAD
   // This widget is the home page of your application. It is stateful, meaning
   // that it has a State object (defined below) that contains fields that affect
   // how it looks.
@@ -131,3 +153,6 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 }
+=======
+>>>>>>> 9ab2717af4a61b40d99ce3d2d51078234268c1e1
+>>>>>>> f03e47c4930b5f8ce26d12e9c9cd76dc915102f6

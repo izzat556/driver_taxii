@@ -34,7 +34,7 @@ class _MainScreenState extends State<MainScreen>
                   child: Icon(Icons.location_pin),
                   width: 60,
                   height: 60,
-                  alignment: Alignment.center)
+                  alignment: Alignment.center)f
             ]),
                MarkerLayer(markers: [
               Marker(
