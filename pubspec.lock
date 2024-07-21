@@ -31,14 +31,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.11.0"
-  bloc:
-    dependency: transitive
-    description:
-      name: bloc
-      sha256: "106842ad6569f0b60297619e9e0b1885c2fb9bf84812935490e6c5275777804e"
-      url: "https://pub.dev"
-    source: hosted
-    version: "8.1.4"
   boolean_selector:
     dependency: transitive
     description:
@@ -63,30 +55,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
-  cloud_firestore:
-    dependency: "direct main"
-    description:
-      name: cloud_firestore
-      sha256: "1232370ad04c21c699d0e73b2dc2e1c3b49258f89a16f0119036fd3c6e8aa2f5"
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.0.2"
-  cloud_firestore_platform_interface:
-    dependency: transitive
-    description:
-      name: cloud_firestore_platform_interface
-      sha256: cfc64ae4a48bbb0ff6730b04f2d4653043c7a9b9008a991b1f2012a534b79e26
-      url: "https://pub.dev"
-    source: hosted
-    version: "6.2.8"
-  cloud_firestore_web:
-    dependency: transitive
-    description:
-      name: cloud_firestore_web
-      sha256: "3db4e4c10feae18d80da86982781578c8e76cb6a43cf83110d8d6a62af9a952a"
-      url: "https://pub.dev"
-    source: hosted
-    version: "4.0.2"
   collection:
     dependency: transitive
     description:
@@ -125,14 +93,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.8"
-  dart_earcut:
-    dependency: transitive
-    description:
-      name: dart_earcut
-      sha256: "41b493147e30a051efb2da1e3acb7f38fe0db60afba24ac1ea5684cee272721e"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.0"
   fake_async:
     dependency: transitive
     description:
@@ -264,14 +224,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_bloc:
-    dependency: "direct main"
-    description:
-      name: flutter_bloc
-      sha256: b594505eac31a0518bdcb4b5b79573b8d9117b193cc80cc12e17d639b10aa27a
-      url: "https://pub.dev"
-    source: hosted
-    version: "8.1.6"
   flutter_lints:
     dependency: "direct dev"
     description:
@@ -518,9 +470,10 @@ packages:
     dependency: transitive
     description:
       name: meta
-      sha256: d584fa6707a52763a52446f02cc621b077888fb63b93bbcb1143a7be5a0c0c04
+      sha256: "7687075e408b093f36e6bbf6c91878cc0d4cd10f409506f7bc996f68220b9136"
       url: "https://pub.dev"
     source: hosted
+<<<<<<< Updated upstream
 <<<<<<< HEAD
     version: "1.11.0"
 =======
@@ -553,6 +506,9 @@ packages:
     version: "1.0.0"
 >>>>>>> 9ab2717af4a61b40d99ce3d2d51078234268c1e1
 >>>>>>> f03e47c4930b5f8ce26d12e9c9cd76dc915102f6
+=======
+    version: "1.12.0"
+>>>>>>> Stashed changes
   path:
     dependency: transitive
     description:
@@ -660,14 +616,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.99"
-  smooth_page_indicator:
-    dependency: "direct main"
-    description:
-      name: smooth_page_indicator
-      sha256: "725bc638d5e79df0c84658e1291449996943f93bacbc2cec49963dbbab48d8ae"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.0"
   source_span:
     dependency: transitive
     description:
@@ -712,9 +660,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "5c2f730018264d276c20e4f1503fd1308dfbbae39ec8ee63c5236311ac06954b"
+      sha256: "9955ae474176f7ac8ee4e989dadfb411a58c30415bcfb648fa04b2b8a03afa7f"
       url: "https://pub.dev"
     source: hosted
+<<<<<<< Updated upstream
 <<<<<<< HEAD
     version: "0.6.1"
 =======
@@ -739,6 +688,9 @@ packages:
 =======
 >>>>>>> 9ab2717af4a61b40d99ce3d2d51078234268c1e1
 >>>>>>> f03e47c4930b5f8ce26d12e9c9cd76dc915102f6
+=======
+    version: "0.7.0"
+>>>>>>> Stashed changes
   vector_math:
     dependency: transitive
     description:
@@ -751,6 +703,7 @@ packages:
     dependency: transitive
     description:
       name: vm_service
+<<<<<<< Updated upstream
 <<<<<<< HEAD
       sha256: b3d56ff4341b8f182b96aceb2fa20e3dcb336b9f867bc0eafc0de10f1048e957
 =======
@@ -791,9 +744,12 @@ packages:
       name: xdg_directories
       sha256: faea9dee56b520b55a566385b84f2e8de55e7496104adada9962e0bd11bcff1d
 >>>>>>> f03e47c4930b5f8ce26d12e9c9cd76dc915102f6
+=======
+      sha256: "3923c89304b715fb1eb6423f017651664a03bf5f4b29983627c4da791f74a4ec"
+>>>>>>> Stashed changes
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.4"
+    version: "14.2.1"
 sdks:
-  dart: ">=3.4.0 <4.0.0"
-  flutter: ">=3.22.0"
+  dart: ">=3.4.0-47.0.dev <4.0.0"
+  flutter: ">=3.18.0-18.0.pre.54"

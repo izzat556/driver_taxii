@@ -5,6 +5,7 @@
 import FlutterMacOS
 import Foundation
 
+<<<<<<< Updated upstream
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -31,4 +32,8 @@ func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
 >>>>>>> 9ab2717af4a61b40d99ce3d2d51078234268c1e1
 >>>>>>> f03e47c4930b5f8ce26d12e9c9cd76dc915102f6
   PathProviderPlugin.register(with: registry.registrar(forPlugin: "PathProviderPlugin"))
+=======
+
+func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
+>>>>>>> Stashed changes
 }
